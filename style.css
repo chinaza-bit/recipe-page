@@ -1,0 +1,117 @@
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Brown-800: hsl(14, 45%, 36%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    max-width: 1440px;
+    height: auto;
+    background-color: var(--Stone-100);
+    display: grid;
+    place-items: center;
+    margin: 40px;
+    font-family: 'Outfit', serif;
+}
+.container{
+    background-color: var(--White);
+    max-width: 1080px;
+    padding: 40px;
+    height: 100%;
+    border-radius: 18px;
+}
+.img-cont{
+    width: 100%;
+}
+img{
+    width: 100%;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border-radius: 8px;
+}
+
+@media (max-width: 720px) {
+    body{
+        margin: 0;
+        padding: 0;
+    }
+    img{
+        border-radius: 0px;
+        width: 100%;
+    }
+    .container{
+        background-color: var(--White);
+        max-width: 100vw;
+        border-radius: 0;
+        padding: 0px;
+    }
+    hr{
+        margin: auto 40px;
+    }
+    .intro, .prep, .ingred, .instr, .nutri{
+        margin: 40px;
+    }    
+}
+h1{ color: var(--Stone-900);}
+h1, h2{ font-family: 'Young Serif', serif; font-weight: 400; }
+.prep{
+    background-color: var(--Rose-50);
+    border-radius: 8px;
+    padding: 20px;
+}
+h2{ color: var(--Brown-800); }
+h3{ color: var(--Rose-800);}
+section.prep li::marker{
+    color: var(--Rose-800);
+}
+section.ingred li::marker, section.instr li::marker{
+    color: var(--Brown-800);
+    font-weight: 700;
+}
+p, li{
+    color: var(--Stone-600);
+}
+ul, ol{
+    padding: 0 28px;
+    margin: 0;
+}
+li{
+    padding: 7px 15px;
+}
+hr{
+    border: none;
+    border-bottom: 1px solid var(--Stone-150);
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+strong{
+    color: var(--Stone-800);
+    font-weight: 700;
+}
+tr{
+    border-bottom: 1px solid var(--Stone-150);
+}
+table td:nth-child(odd){
+    color: var(--Stone-600);
+    padding-left: 40px;
+}
+table td:nth-child(even){
+    color: var(--Brown-800);
+    font-weight: 700;
+}
+table #rmv-bd{
+    border-bottom:   none;
+}
+td{
+    padding: 15px;
+}
